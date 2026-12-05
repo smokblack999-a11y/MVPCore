@@ -35,7 +35,7 @@ import java.util.concurrent.atomic.AtomicLong;
  * TDLib JSON transport for a normal Telegram user account.
  * Generated TDLib classes never cross the public API boundary.
  */
-public final class TdLibTransport implements TelegramTransport, AutoCloseable {
+public final class TdLibTransport implements TelegramTransport {
     private static final Gson GSON = new Gson();
     private final TdLibTransportConfig config;
     private final TdJsonBridge td;
