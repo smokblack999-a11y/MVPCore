@@ -448,9 +448,6 @@ public final class TdLibTransport implements TelegramTransport {
                 if (raw == null || raw.isEmpty()) continue;
                 JsonObject update = JsonParser.parseString(raw).getAsJsonObject();
                 handle(update);
-            } catch (InterruptedException ignored) {
-                Thread.currentThread().interrupt();
-                break;
             } catch (Throwable error) {
                 if (running.get()) notifyError(TelegramJsonErrorMapper.fromThrowable(error));
             }
