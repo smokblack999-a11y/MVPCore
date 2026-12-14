@@ -10,6 +10,6 @@ targetCompatibility = JavaVersion.VERSION_1_8
 
 repositories { mavenCentral() }
 
-java { withSourcesJar() }
+// Keep compatibility with the repository's legacy Gradle wrapper.
 
 jar { manifest { attributes('Automatic-Module-Name': 'serg.chuprin.telegram.core') } }
